@@ -140,7 +140,7 @@ void setup() {
 
   // WiFi
   Serial.print("WiFi verbinden ... ");
-  WiFi.begin("Delannoy", "kampendaal,34");
+  WiFi.begin("JOUW_WIFI_SSID", "JOUW_WIFI_WACHTWOORD");  // vul je eigen wifi in
   unsigned long tmo = millis() + 15000;
   while (WiFi.status() != WL_CONNECTED && millis() < tmo) {
     delay(500); Serial.print("."); yield();

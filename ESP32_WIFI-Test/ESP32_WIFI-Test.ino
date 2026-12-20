@@ -9,7 +9,7 @@
  * 1. Selecteer de juiste USB-poort en board type in de Arduino IDE (bijv. "ESP32C6 Dev Module" voor ESP32-C6).
  * 2. Flash deze sketch naar de ESP32.
  * 3. Open de Serial Monitor (baud rate: 115200) om het rapport te zien.
- * 4. De sketch voert een WiFi-test uit met hardcoded credentials ("Delannoy", "kampendaal,34").
+ * 4. De sketch voert een WiFi-test uit met de wifi-gegevens bovenaan (WIFI_SSID en WIFI_PASSWORD): vul je eigen wifi in.
  * 5. Als de WiFi-connectie slaagt, worden specificaties, MAC en IP getoond.
  * 6. Dit is een eenmalige uitvoering in setup(); loop() is leeg.
  * 7. Herhaal voor elke ESP32 in serie: flash, bekijk output, unplug en herhaal.
@@ -28,6 +28,10 @@
 #include <WiFi.h>      // Voor WiFi-functionaliteit
 #include <esp_chip_info.h>  // Voor chip-specificaties (ESP32 core)
 
+// ---- WIFI: hier je eigen thuiswifi-gegevens invullen ----
+const char* WIFI_SSID     = "JOUW_WIFI_SSID";
+const char* WIFI_PASSWORD = "JOUW_WIFI_WACHTWOORD";
+
 void setup() {
   Serial.begin(115200);
   while (!Serial) {
@@ -39,8 +43,8 @@ void setup() {
 
   // 1) WiFi Test
   Serial.println("1. WiFi Test:");
-  Serial.print("   Verbinden met WiFi (SSID: Delannoy)... ");
-  WiFi.begin("Delannoy", "kampendaal,34");
+  Serial.print("   Verbinden met WiFi (SSID: "); Serial.print(WIFI_SSID); Serial.print(")... ");
+  WiFi.begin(WIFI_SSID, WIFI_PASSWORD);
 
   unsigned long startTime = millis();
   while (WiFi.status() != WL_CONNECTED && millis() - startTime < 10000) {  // Timeout na 10 seconden

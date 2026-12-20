@@ -36,11 +36,11 @@ Elke pin knippert 2 seconden
 
 --- WiFi scan ---
 5 netwerken gevonden:
-  Delannoy (RSSI: -58 dBm)
-  SMA1930040367 (RSSI: -74 dBm)
-  telenet-24 (RSSI: -85 dBm)
-  Proximus Public Wi-Fi (RSSI: -91 dBm)
-  WiFi-2.4-2960 (RSSI: -93 dBm)
+  (eigen wifi) (RSSI: -58 dBm)
+  (wifi buren 1) (RSSI: -74 dBm)
+  (wifi buren 2) (RSSI: -85 dBm)
+  (publieke wifi) (RSSI: -91 dBm)
+  (wifi buren 3) (RSSI: -93 dBm)
 
 --- Flash info ---
 Flash grootte: 16384 KB

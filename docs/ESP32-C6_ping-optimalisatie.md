@@ -2861,7 +2861,7 @@ Maak: `~/Library/LaunchAgents/com.esp32.ping.plist`
     <string>com.esp32.ping</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/kampendaal/Desktop/PINGING_Files/ping_test_v2.sh</string>
+        <string>/Users/JOUW_NAAM/Desktop/PINGING_Files/ping_test_v2.sh</string>
     </array>
     <key>RunAtLoad</key>
     <true/>
