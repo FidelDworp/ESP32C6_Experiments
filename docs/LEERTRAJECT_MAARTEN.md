@@ -165,11 +165,91 @@ Nu werk je met mijn shield en met 5 en 12 V, zoals in de SCHuur. Er komt geen 23
 
 **Voor later.** In ESP32C6\_Experiments staan nog twee dingen. In `docs/ESP32-C6_ping-optimalisatie.md` staan mijn notities over waarom een controller na een tijdje niet meer antwoordde: de wifi ging slapen om stroom te sparen. In `old/` staan drie oudere simulaties die zich voordoen als Matter-toestel, om Apple Home uit te proberen. Sinds november 2026 loopt Matter niet meer via de ESP32’s. Ze zijn interessant om te lezen, maar ze zijn groot en vragen speciale instellingen.
 
+## Inspiratie: mijn vroege experimenten
+
+Alles wat in de SCHuur werkt, begon als een klein experiment op tafel. Hier zijn er een paar, van 2014 tot nu. Kijk ze als inspiratie: veel ervan kun je vandaag met een ESP32 en een kant-en-klare module in een avond namaken.
+
+![DHT22 Temp & Humi sensor test (2014)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/dht22_temp_humi_sensor_test_2014.jpg)
+
+*2014: mijn eerste test met een DHT22, een sensor voor temperatuur en vocht. Zo begint het: één sensor, een paar draadjes, een breadboard.*
+
+![SparkBoX experiments (2014)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/sparkbox_experiments_2014.jpg)
+
+*De eerste proeven met de SparkBoX, de kast die later de controller van de badkamer werd.*
+
+![PT1000 sensor TC opamp test (2015)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/pt1000_sensor_tc_opamp_test_2015.jpg)
+
+*Een PT1000 (een temperatuursensor voor hoge temperaturen, zoals in de boiler) uitlezen met een opamp. Vandaag doet een kant-en-klare module dat.*
+
+![Smartec SMT172 Temp sensor test](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/smartec_smt172_temp_sensor_test.jpg)
+
+*Een andere temperatuursensor uitproberen. Vergelijken leert je veel.*
+
+![Particle Spark Core-Relay shield (2016)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/particle_spark_core_relay_shield_2016.jpg)
+
+*Een relais schakelen met een Spark Core, de voorganger van de Photon.*
+
+![Testen van 14 LED lampen 2.5W voor R-BADK (2016)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/testen_van_14_led_lampen_2_5w_voor_r_badk_2016.jpg)
+
+*Eerst testen, dan pas inbouwen: 14 ledlampjes van 2,5 W voor de badkamer.*
+
+![Arduino Nano met OLED display](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/arduino_nano_met_oled_display.jpg)
+
+*Een Arduino Nano met een klein OLED-schermpje. Een schermpje erbij maakt een experiment meteen leuker.*
+
+![2 Oled displays op breadboard w Particle SPARK (2016)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/2_oled_displays_op_breadboard_w_particle_spark_2016.jpg)
+
+*Twee OLED-schermpjes op een breadboard, aan een Spark.*
+
+![Experiment met Particle SPARK controller met SD kaart music box module & LCD display (2017)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/experiment_met_particle_spark_controller_met_sd_kaart_music_box_module.jpg)
+
+*Muziek van een SD-kaartje afspelen, met een LCD-schermpje erbij.*
+
+![PhotoniX met EMIC text-to-speech module](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/photonix_met_emic_text_to_speech_module.jpg)
+
+*Een controller die praat: een module die tekst uitspreekt.*
+
+![PhotoniX met fingerprint module](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/photonix_met_fingerprint_module.jpg)
+
+*Een vingerafdruklezer als proef voor de toegangscontrole.*
+
+![PhotoniX shield met Transmitter 455Mhz module](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/photonix_shield_met_transmitter_455mhz_module.jpg)
+
+*Een radiozendertje, om draadloos iets te bedienen.*
+
+![Experimenten met RADAR sensors ipv PIR sensors en DUST sensor](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/experimenten_met_radar_sensors_ipv_pir_sensors_en_dust_sensor.jpg)
+
+*Radarsensoren in plaats van PIR-bewegingsmelders, en een stofsensor.*
+
+![Experiment voor een status strip wat later de Matrix werd](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/experiment_voor_een_status_strip_wat_later_de_matrix_werd.jpg)
+
+*Een ledstrip als statuslampjes. Daaruit groeide later het Dashboard met 16 × 16 lampjes.*
+
+![Mijn ontwerp voor een Analoog automatisch kippendeurtje (2016)](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/mijn_ontwerp_voor_een_analoog_automatisch_kippendeurtje_2016.jpg)
+
+*Een kippendeurtje dat vanzelf opengaat en sluit, helemaal analoog, zonder computertje.*
+
+![Ontwikkeling van WaterlevelX om nivo van regenwaterputten te meten](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/ontwikkeling_van_waterlevelx_om_nivo_van_regenwaterputten_te_meten.jpg)
+
+*WaterlevelX: het peil van de regenwaterputten meten.*
+
+![Experimenten met RPi april 2018](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/experimenten_met_rpi_april_2018.jpg)
+
+*2018: de eerste proeven met een Raspberry Pi.*
+
+![Eerste test om Photon shield om te vormen naar ESP32](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/eerste_test_om_photon_shield_om_te_vormen_naar_esp32.jpg)
+
+*De eerste test om mijn Photon-shield geschikt te maken voor een ESP32. Zo begon de overstap.*
+
 ## Je eigen ventilatie als voorbeeld
 
 Je ventilatie (Begetube 350 R) heeft een ingang van 0 tot 10 V: hoe hoger de spanning, hoe harder ze draait. Een ESP32 maakt een webpagina met een schuifbalk (`http://pwmtest.local`). Hij zet zijn uitgang duizenden keren per seconde aan en uit (PWM), en een AnaBoX maakt daar een rustige spanning van 0–10 V van.
 
 Een eigenaardigheid: **0 V betekent bij deze unit volle kracht.** Daarom start de sketch in een veilige stand en gaat hij nooit onder 0,3 V. Alles over deze controller staat in [HVAC\_WONING](https://github.com/FidelDworp/HVAC_WONING).
+
+![Demo bordje voor maarten voor de ventilatie 0-10V DC regeling](https://raw.githubusercontent.com/FidelDworp/Zarlardinge-Home-Automation/main/docs/fotos/album/demo_bordje_voor_maarten_voor_de_ventilatie_0_10v_dc_regeling.jpg)
+
+*Het demobordje dat ik voor jou maakte: een ESP32 en een AnaBoX die je ventilatie met 0 tot 10 V regelen. Een mooi eerste project om zelf te begrijpen en aan te passen.*
 
 ## De Terminal op je MacBook
 
