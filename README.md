@@ -1,6 +1,6 @@
 # ESP32C6_Experiments
 
-Losse test- en proefsketches voor de ESP32-C6. **Hier horen experimenten thuis, niet in de productiesketches** (zie de ROOM-standaard in `ESP32C6_ROOMS`). Elke sketch staat in een eigen map met dezelfde naam, zodat de Arduino IDE hem rechtstreeks opent.
+Losse test- en proefsketches voor de ESP32-C6, en het **[leertraject voor Maarten](docs/LEERTRAJECT_MAARTEN.md)**: zelf leren en experimenteren met de ESP32, van een knipperend ledje tot de Google Sheets en hulp van AI. **Hier horen experimenten thuis, niet in de productiesketches** (zie de ROOM-standaard in `ESP32C6_ROOMS`). Elke sketch staat in een eigen map met dezelfde naam, zodat de Arduino IDE hem rechtstreeks opent.
 
 | Map | Wat |
 |---|---|
@@ -10,6 +10,7 @@ Losse test- en proefsketches voor de ESP32-C6. **Hier horen experimenten thuis, 
 | `ESP32_DS18B20_TEST/` | Proof of concept DS18B20 op de ESP32-C6 (de gewone OneWire-bibliotheek werkte niet) |
 | `ESP32C6_DS18B20_ID-scanner/` | Welke DS18B20's hangen er op de bus? Toont de adressen |
 | `Pixel_sequence_Test/` | Pixelvolgorde bepalen van een matrix in "serpentine"-volgorde |
+| `docs/LEERTRAJECT_MAARTEN.md` | Leertraject voor Maarten: experimenten in trappen, de Terminal, GitHub, Google Sheets, AI en veiligheid |
 | `docs/ESP32-C6_ping-optimalisatie.md` | Notities over ping- en WiFi-optimalisatie |
 | `old/` | Matter-simulaties (ECO, HVAC, ROOM) en het Matter-stappenplan: niet meer in gebruik sinds Matter van de ESP32's verdween (nov 2026) |
 
